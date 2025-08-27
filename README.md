@@ -30,7 +30,7 @@
 ### 1. 克隆项目
 
 ```bash
-git clone <项目地址>
+git clone https://github.com/q3224536684/vue-audio-transcription
 cd vue-audio-transcription
 ```
 
@@ -87,16 +87,19 @@ vue-audio-transcription/
 ## 🌟 核心功能
 
 ### 音频文件支持
+
 - 自动检测音频文件类型
 - 支持常见音频格式
 - 显示文件大小信息
 
 ### 上传进度
+
 - 实时显示上传进度条
 - 动态状态指示器
 - 错误处理和提示
 
 ### 转录结果
+
 - 自动过滤表情符号
 - 支持一键复制功能
 - 可滚动的结果显示区域
@@ -104,6 +107,7 @@ vue-audio-transcription/
 ## 🎨 界面设计
 
 采用现代化的 iOS 风格设计：
+
 - 圆角卡片布局
 - 柔和的阴影效果
 - 蓝色主题色彩
@@ -113,6 +117,7 @@ vue-audio-transcription/
 ## 🔑 API 配置
 
 应用使用硅基流动的语音转文字 API：
+
 - **端点**: `https://api.siliconflow.cn/v1/audio/transcriptions`
 - **模型**: `FunAudioLLM/SenseVoiceSmall`
 - **认证**: Bearer Token
